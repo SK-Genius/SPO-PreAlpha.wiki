@@ -1,6 +1,6 @@
 *Namen*
 * Bezeichner werden in CamelCase geschrieben (beginnend mit einem Großbuchstaben oder Ziffer), dem voran kann ein Kleinbuchstabe wenn es sich um folgendes handelt:
-** aArgumen
+** aArgument
 ** tType
 ** mModul
 ** gGlobal
