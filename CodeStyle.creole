@@ -1,4 +1,4 @@
-*Namen*
+**Namen**
 * Bezeichner werden in CamelCase geschrieben (beginnend mit einem Großbuchstaben oder Ziffer), dem voran kann ein Kleinbuchstabe wenn es sich um folgendes handelt:
 ** aArgument
 ** tType
@@ -6,12 +6,15 @@
 ** gGlobal
 ** cKonstante
 
-*Klammer*
+**Klammer**
 * Klammern schließen in der selben Zeile in der sie geöffnet werden:
-<pre><code>tInt32 Min(tInt32 a1, tInt32 a2) { if (a1 < a2) { return a1; } else { return a2; } }</code></pre>
+{{{
+tInt32 Min(tInt32 a1, tInt32 a2) { if (a1 < a2) { return a1; } else { return a2; } }
+}}}
 
 * Oder nach der öffnenden Klammer folgt ein Zeilenumbruch. Die zugehörigen schließenden Klammer beginnt in einer neuen Zeile:
-<pre><code>tInt32 Min(
+{{{
+Min(
     tInt32 a1,
     tInt32 a2
 ) {
@@ -22,15 +25,15 @@
     } else {
         return a2;
     }
-}</code></pre>
-
+}
+}}}
 * Diese Regel gilt für alle Arten von Klammern:
-<pre><code>{...} (...) [...] <...></code></pre>
+{{{ {...} (...) [...] <...> }}}
 
-
-*Kommentare*
+**Kommentare**
 * Funktionskopf
-<pre><code>//================================================================================
+{{{
+//================================================================================
 public tResType
 FunctionName( // Kommentar zu Funktion
     tArgType1 aArgument1, // Kommentar zum ersten Argument
@@ -38,4 +41,5 @@ FunctionName( // Kommentar zu Funktion
 //================================================================================
 ) {
     ...
-}</code></pre>
+}
+}}}
