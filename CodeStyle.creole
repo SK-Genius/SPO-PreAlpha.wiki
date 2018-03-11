@@ -1,18 +1,18 @@
-**Namen**
-* Bezeichner werden in CamelCase geschrieben (beginnend mit einem Großbuchstaben oder Ziffer), dem voran kann ein Kleinbuchstabe wenn es sich um folgendes handelt:
-** aArgument
-** tType
-** mModul
-** gGlobal
-** cKonstante
+== Namen
+Bezeichner werden in CamelCase geschrieben (beginnend mit einem Großbuchstaben oder Ziffer), dem voran kann ein Kleinbuchstabe wenn es sich um folgendes handelt:
+* aArgument
+* tType
+* mModul
+* gGlobal
+* cKonstante
 
-**Klammer**
-* Klammern schließen in der selben Zeile in der sie geöffnet werden:
+== Klammer
+Klammern schließen in der selben Zeile in der sie geöffnet werden:
 {{{
 tInt32 Min(tInt32 a1, tInt32 a2) { if (a1 < a2) { return a1; } else { return a2; } }
 }}}
 
-* Oder nach der öffnenden Klammer folgt ein Zeilenumbruch. Die zugehörigen schließenden Klammer beginnt in einer neuen Zeile:
+Oder nach der öffnenden Klammer folgt ein Zeilenumbruch. Die zugehörigen schließenden Klammer beginnt in einer neuen Zeile:
 {{{
 Min(
     tInt32 a1,
@@ -27,11 +27,11 @@ Min(
     }
 }
 }}}
-* Diese Regel gilt für alle Arten von Klammern:
+Diese Regel gilt für alle Arten von Klammern:
 {{{ {...} (...) [...] <...> }}}
 
-**Kommentare**
-* Funktionskopf
+== Kommentare
+=== Funktionskopf
 {{{
 //================================================================================
 public tResType
