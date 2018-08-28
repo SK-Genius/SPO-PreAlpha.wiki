@@ -2,3 +2,4 @@
 [![CodeCov](https://codecov.io/gh/SK-Genius/SPO-PreAlpha/branch/master/graph/badge.svg)](https://codecov.io/gh/SK-Genius/SPO-PreAlpha)
 [![Codacy](https://api.codacy.com/project/badge/Grade/12a91007845143038cc5e16d51b46aca)](https://www.codacy.com/app/SK-Genius/SPO-PreAlpha?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=SK-Genius/SPO-PreAlpha&amp;utm_campaign=Badge_Grade)
 [![CodeFactor](https://www.codefactor.io/repository/github/sk-genius/spo-prealpha/badge)](https://www.codefactor.io/repository/github/sk-genius/spo-prealpha)
+[![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=SPO_CS&metric=alert_status)](https://sonarcloud.io/dashboard/index/SPO_CS)
