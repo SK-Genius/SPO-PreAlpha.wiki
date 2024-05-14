@@ -1,5 +1,5 @@
 == Namen
-Bezeichner werden in CamelCase geschrieben (beginnend mit einem Großbuchstaben oder Ziffer), dem voran kann ein Kleinbuchstabe wenn es sich um folgendes handelt:
+Bezeichner werden in CamelCase geschrieben (beginnend mit einem Großbuchstaben oder Ziffer), dem voran kann ein Kleinbuchstabe stehen falls es sich um eines der folgendes gruppen handelt:
 * aArgument
 * tType
 * mModul
