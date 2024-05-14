@@ -27,18 +27,25 @@ Min(
     }
 }
 }}}
+Ist das erst Argument ein Literal so darf dieser noch hinter due öfnende klammer geschrieben werden:
+{{{
+Test("MeinTest",
+    _ => {
+        // Test Code
+    }
+);
+}}}
+
 Diese Regel gilt für alle Arten von Klammern:
 {{{ {...} (...) [...] <...> }}}
 
 == Kommentare
 === Funktionskopf
 {{{
-//================================================================================
 public tResType
 FunctionName( // Kommentar zu Funktion
     tArgType1 aArgument1, // Kommentar zum ersten Argument
     tArgType2 aArgument2  // Kommentar zum zweiten Argument
-//================================================================================
 ) {
     ...
 }
